@@ -83,3 +83,7 @@ kubectl get pods
 ```
 
 ```
+
+## Hosted checkout trace
+
+[Open the visual checkout fault walkthrough](https://rybnd.github.io/microservices-demo/). The sample trace shows payment timeout propagation, skipped downstream calls, and a successful retry path with an idempotency explanation. Trace timings and order values are fixtures; the page does not query a Kubernetes cluster or send a payment.
